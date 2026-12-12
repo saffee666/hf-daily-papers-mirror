@@ -5,8 +5,36 @@
     <link>https://saffee666.github.io/hf-daily-papers-mirror</link>
     <description>Daily HuggingFace papers mirrored for access from China</description>
     <language>en</language>
-    <lastBuildDate>2026-12-11</lastBuildDate>
+    <lastBuildDate>2026-12-12</lastBuildDate>
     <atom:link href="https://saffee666.github.io/hf-daily-papers-mirror/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling</title>
+      <link>https://arxiv.org/abs/2612.09231</link>
+      <guid isPermaLink="false">2612.09231</guid>
+      <description>Jason Toskov, Oriol Barbany, Rishubh Singh — The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3</description>
+      <pubDate>2026-12-05T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization</title>
+      <link>https://arxiv.org/abs/2612.08451</link>
+      <guid isPermaLink="false">2612.08451</guid>
+      <description>Hongjun Liu, Shuyu Chen, Kaiser Sun — Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem supports multiple historical representation levels, jointly optimizes memory fidelity and rewrite boundaries according to predicted decision loss and serving cost, and consolidates memory updates through shared suffix reconstruction. Across AndroTMem-Bench and MMLongBench-Doc, our fixed-batch memory</description>
+      <pubDate>2026-12-05T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Preserving Task Principles in Recursive Self-Play</title>
+      <link>https://arxiv.org/abs/2612.14114</link>
+      <guid isPermaLink="false">2612.14114</guid>
+      <description>Runsheng Yu, Shuxin Zhuang, Zhuoyang Song — Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Representation. We propose Retention-Guided Self-Play (RGSP), a framework in which a Questioner generates reference tasks, a verification step validates candidate task-response pairs, and only tasks sol</description>
+      <pubDate>2026-12-09T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead</title>
+      <link>https://arxiv.org/abs/2612.17284</link>
+      <guid isPermaLink="false">2612.17284</guid>
+      <description>Jessica Bader, Mateusz Pach, Serge Belongie — Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts</description>
+      <pubDate>2026-12-10T00:00:00.000Z</pubDate>
+    </item>
     <item>
       <title>Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation</title>
       <link>https://arxiv.org/abs/2611.38678</link>
@@ -329,35 +357,6 @@
       <guid isPermaLink="false">2612.15683</guid>
       <description>Daniel Zou, Shalin Jain, Xianghui Xie — Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter</description>
       <pubDate>2026-12-09T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Inference-Time Self-Aligned Drift for Few-Step Flow Matching</title>
-      <link>https://arxiv.org/abs/2612.11580</link>
-      <guid isPermaLink="false">2612.11580</guid>
-      <description>Shigui Li, Jian Xu, Wei Chen — Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions. It then int</description>
-      <pubDate>2026-12-09T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models</title>
-      <link>https://arxiv.org/abs/2611.36977</link>
-      <guid isPermaLink="false">2611.36977</guid>
-      <description>Tianle Chen, Yuwen Tan, Wenqi Wang — Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they came from an unseen generator? We introduce LineagePrint, which projects frozen forensic features onto a subspace that separates registered generators and averages them into one fingerprint per set. We use outputs processed in the same way as the test set to center the fingerprint and calibrate the threshold for flagging unseen generators. On sets of 8 images, LineagePrint separat</description>
-      <pubDate>2026-11-27T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Multi-LoRA Training: Synchronization Is All Devices Don&apos;t Need</title>
-      <link>https://arxiv.org/abs/2612.15016</link>
-      <guid isPermaLink="false">2612.15016</guid>
-      <description>Nemo Lv, Rio Yang, Nolan Ho — Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers.
-  We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. Each GPU reads base shards from peers without peer participation during compute and offloads compact adapter gradients to host shared memory after each microbatch. Any idle GPU can run any ready ses</description>
-      <pubDate>2026-12-09T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Palimpsest: Spatial Belief Improvement through Self-Evolving Agents</title>
-      <link>https://arxiv.org/abs/2611.40627</link>
-      <guid isPermaLink="false">2611.40627</guid>
-      <description>Tianjun Gu, Shao Zeng, Ruixin Zhang — Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from the revised records. Across 380 ReVSI scenes, Palimpsest scores 67.2, a gain of 19.9 points over direct video answering with the same model backbone. In a separate test of missing-object recovery, rev</description>
-      <pubDate>2026-11-30T00:00:00.000Z</pubDate>
     </item>
   </channel>
 </rss>

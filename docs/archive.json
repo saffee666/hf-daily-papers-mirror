@@ -106778,7 +106778,7 @@
       "upvotes": 0,
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
-      "githubRepo": "",
+      "githubRepo": "https://github.com/hanyangyu1021/Steer-S1",
       "submittedBy": "Hanyangyu"
     },
     "2611.40844": {
@@ -107661,9 +107661,82 @@
       "submittedOnDailyAt": "2026-12-10T00:00:00.000Z",
       "githubRepo": "",
       "submittedBy": "Gradygu3u"
+    },
+    "2612.09231": {
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "authors": [
+        "Jason Toskov",
+        "Oriol Barbany",
+        "Rishubh Singh",
+        "Jinya Sakurai",
+        "Efe Tarhan",
+        "Oğuzhan Fatih Kar",
+        "Roman Bachmann",
+        "Amir Zadeh",
+        "Jesse Allardice",
+        "Chuan Li",
+        "Carme Torras",
+        "Afshin Dehghan",
+        "Amir Zamir"
+      ],
+      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
+      "upvotes": 0,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "githubRepo": "https://github.com/EPFL-VILAB/omnidimm",
+      "submittedBy": "Jason-Toskov"
+    },
+    "2612.08451": {
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "authors": [
+        "Hongjun Liu",
+        "Shuyu Chen",
+        "Kaiser Sun",
+        "Ruohao Li",
+        "Chen Zhao"
+      ],
+      "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem supports multiple historical representation levels, jointly optimizes memory fidelity and rewrite boundaries according to predicted decision loss and serving cost, and consolidates memory updates through shared suffix reconstruction. Across AndroTMem-Bench and MMLongBench-Doc, our fixed-batch memory controller matches or improves upon performance using the full history while reducing execution time by 61-87%, with additional savings in resident KV usage and uncached computation. Joint planning further reduces historical memory tokens by 50.2% and uncached computation by 57.1% relative to fixed-batch control, with comparable GUI completion. Our results establish that jointly optimizing memory fidelity and cache-aware execution is an effective approach to reducing the cost of long-horizon multimodal agents while preserving task performance.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "githubRepo": "https://github.com/HolaYan/EffiMem_Code",
+      "submittedBy": "Jan150000"
+    },
+    "2612.14114": {
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "authors": [
+        "Runsheng Yu",
+        "Shuxin Zhuang",
+        "Zhuoyang Song",
+        "Yanchen Deng",
+        "Tao Li"
+      ],
+      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Representation. We propose Retention-Guided Self-Play (RGSP), a framework in which a Questioner generates reference tasks, a verification step validates candidate task-response pairs, and only tasks solvable by the current Solver are admitted into a dynamically refreshed reference bank. RGSP combines reference negative log-likelihood (NLL) with gradient projection to constrain learning updates that conflict with retained references. We evaluate RGSP on API-Bank, ZebraLogic, MATH, and DeepMath using Qwen and Gemma models. Results show improvements over Skill Self-Play across the evaluated domains. RGSP gains 4.61 percentage points on Qwen API-Bank and improves call-stage protocol adherence on BFCL. These findings highlight the importance of accounting for principle adherence alongside capability acquisition in recursive self-improvement.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "githubRepo": "https://github.com/yurunsheng1/RGSP",
+      "submittedBy": "rsyu"
+    },
+    "2612.17284": {
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-11T00:00:00.000Z",
+      "githubRepo": "https://github.com/gmum/aot-cheat",
+      "submittedBy": "Jessica-bader"
     }
   },
   "dates": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -107752,7 +107825,6 @@
     "2026-09-16",
     "2026-09-15",
     "2026-09-14",
-    "2026-09-13",
-    "2026-09-12"
+    "2026-09-13"
   ]
 }

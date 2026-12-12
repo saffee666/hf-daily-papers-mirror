@@ -1,7 +1,83 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "count": 50,
   "papers": [
+    {
+      "id": "2612.09231",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "authors": [
+        "Jason Toskov",
+        "Oriol Barbany",
+        "Rishubh Singh",
+        "Jinya Sakurai",
+        "Efe Tarhan",
+        "Oğuzhan Fatih Kar",
+        "Roman Bachmann",
+        "Amir Zadeh",
+        "Jesse Allardice",
+        "Chuan Li",
+        "Carme Torras",
+        "Afshin Dehghan",
+        "Amir Zamir"
+      ],
+      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
+      "upvotes": 0,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.09231",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.09231",
+      "githubRepo": "https://github.com/EPFL-VILAB/omnidimm"
+    },
+    {
+      "id": "2612.08451",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "authors": [
+        "Hongjun Liu",
+        "Shuyu Chen",
+        "Kaiser Sun",
+        "Ruohao Li",
+        "Chen Zhao"
+      ],
+      "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem supports multiple historical representation levels, jointly optimizes memory fidelity and rewrite boundaries according to predicted decision loss and serving cost, and consolidates memory updates through shared suffix reconstruction. Across AndroTMem-Bench and MMLongBench-Doc, our fixed-batch memory controller matches or improves upon performance using the full history while reducing execution time by 61-87%, with additional savings in resident KV usage and uncached computation. Joint planning further reduces historical memory tokens by 50.2% and uncached computation by 57.1% relative to fixed-batch control, with comparable GUI completion. Our results establish that jointly optimizing memory fidelity and cache-aware execution is an effective approach to reducing the cost of long-horizon multimodal agents while preserving task performance.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.08451",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.08451",
+      "githubRepo": "https://github.com/HolaYan/EffiMem_Code"
+    },
+    {
+      "id": "2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "authors": [
+        "Runsheng Yu",
+        "Shuxin Zhuang",
+        "Zhuoyang Song",
+        "Yanchen Deng",
+        "Tao Li"
+      ],
+      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Representation. We propose Retention-Guided Self-Play (RGSP), a framework in which a Questioner generates reference tasks, a verification step validates candidate task-response pairs, and only tasks solvable by the current Solver are admitted into a dynamically refreshed reference bank. RGSP combines reference negative log-likelihood (NLL) with gradient projection to constrain learning updates that conflict with retained references. We evaluate RGSP on API-Bank, ZebraLogic, MATH, and DeepMath using Qwen and Gemma models. Results show improvements over Skill Self-Play across the evaluated domains. RGSP gains 4.61 percentage points on Qwen API-Bank and improves call-stage protocol adherence on BFCL. These findings highlight the importance of accounting for principle adherence alongside capability acquisition in recursive self-improvement.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.14114",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.14114",
+      "githubRepo": "https://github.com/yurunsheng1/RGSP"
+    },
+    {
+      "id": "2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.17284",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.17284",
+      "githubRepo": "https://github.com/gmum/aot-cheat"
+    },
     {
       "id": "2611.38678",
       "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
@@ -217,7 +293,7 @@
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "arxivUrl": "https://arxiv.org/abs/2612.15277",
       "arxivPdfUrl": "https://arxiv.org/pdf/2612.15277",
-      "githubRepo": null
+      "githubRepo": "https://github.com/hanyangyu1021/Steer-S1"
     },
     {
       "id": "2611.40844",
@@ -1052,91 +1128,6 @@
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "arxivUrl": "https://arxiv.org/abs/2612.15683",
       "arxivPdfUrl": "https://arxiv.org/pdf/2612.15683",
-      "githubRepo": null
-    },
-    {
-      "id": "2612.11580",
-      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
-      "authors": [
-        "Shigui Li",
-        "Jian Xu",
-        "Wei Chen",
-        "Junmei Yang",
-        "Fei Wang",
-        "Daiguo Zhou",
-        "Delu Zeng"
-      ],
-      "summary": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions. It then integrates this drift with Gaussian fluctuations through an exact local Ornstein--Uhlenbeck transition, calibrating the noise scale from the model's response to previous sampling perturbations. For linear FM, we quantify the covariance omitted by a population Euler step and relate it to velocity changes along the flow. By accounting for stochastic history and calibration bias, we derive conditions for reducing the leading local covariance error. The refinement requires no retraining, external guidance models, or additional neural function evaluations (NFE). On ImageNet-256 with SiT-XL/2, SADrift cuts 10-NFE Euler FID from 8.35 to 3.82 and reaches 2.00 with 20-step Heun2 (vs.\\ 2.06 at 250 steps). It also improves VBench temporal consistency scores on few-step video generation with a distilled Wan2.1 pipeline.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.11580",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.11580",
-      "githubRepo": null
-    },
-    {
-      "id": "2611.36977",
-      "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
-      "authors": [
-        "Tianle Chen",
-        "Yuwen Tan",
-        "Wenqi Wang",
-        "Lingxiao Li",
-        "Jike Zhong",
-        "Jean Huang",
-        "Pushkar Singh"
-      ],
-      "summary": "Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they came from an unseen generator? We introduce LineagePrint, which projects frozen forensic features onto a subspace that separates registered generators and averages them into one fingerprint per set. We use outputs processed in the same way as the test set to center the fingerprint and calibrate the threshold for flagging unseen generators. On sets of 8 images, LineagePrint separates 29 unseen models from 12 registered generators with an AUROC of 0.89 across ten processing pipelines. The strongest out-of-distribution baseline reaches 0.82 with the same set averaging and centering. LineagePrint also outperforms the baselines on a second image dataset and on speech across codecs, and the false-alarm rate stays close to the target. Light descendants and weight merges are often attributed to their base model, while heavy style fine-tunes rarely are. Using the distance to a base model's fingerprint, we verify family membership for 25 documented relatives with an AUROC of 0.92. Models with the same architecture can have different fingerprints: Playground v2, trained from scratch on the SDXL architecture, is as far from SDXL as from SD1 and SD2. Changing only the decoder switches the attribution from SD1 to SD2. By contrast, SDXL, FLUX.1, and SD3.5 are still attributed to their original families when they use another family's autoencoder.",
-      "upvotes": 0,
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2611.36977",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2611.36977",
-      "githubRepo": null
-    },
-    {
-      "id": "2612.15016",
-      "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
-      "authors": [
-        "Nemo Lv",
-        "Rio Yang",
-        "Nolan Ho",
-        "Steven Chiang",
-        "Kieran Liu",
-        "Atlas Zeng",
-        "Bosong Yang",
-        "Andrew Chen",
-        "Pony Ma"
-      ],
-      "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers.\n  We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. Each GPU reads base shards from peers without peer participation during compute and offloads compact adapter gradients to host shared memory after each microbatch. Any idle GPU can run any ready session's next microbatch while the host CPU runs optimizer updates asynchronously. While preserving step order per session, MintZero packs requests of varying lengths into multi-LoRA batches for bounded GPU queues and steals tail batches for idle GPUs. Across Qwen3.5-9B and Qwen3.8-27B, MintZero reaches 1.00x-1.06x FSDP2 throughput when running one session. In concurrent training, MintZero outperforms FSDP2 by up to 1.90x when requests have one sample per GPU and by up to 5.58x with fewer samples than GPUs. Across both regimes, it reaches 1.04x-1.45x the throughput of FSDP2 equipped with multi-LoRA batching and asynchronous host optimization. Removing the step barrier yields 1.08x-1.39x the concurrent throughput of ODC adapted to LoRA with overlapped host optimization. MintZero reaches 1.19x-1.29x the throughput of LoRAFusion (offline MILP) under online arrivals. Under bursty arrivals, it outperforms static GPU binding by 1.63x-1.67x and sustains 98.2% active GPU utilization.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.15016",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.15016",
-      "githubRepo": null
-    },
-    {
-      "id": "2611.40627",
-      "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
-      "authors": [
-        "Tianjun Gu",
-        "Shao Zeng",
-        "Ruixin Zhang",
-        "Chenghua Gong",
-        "Haoran Li",
-        "Haonan Wang",
-        "Yuan Xie",
-        "Jingyu Gong",
-        "Jingyun Zhang",
-        "Jun Wang",
-        "Rizen Guo",
-        "Lizhuang Ma",
-        "Shouhong Ding",
-        "Xin Tan"
-      ],
-      "summary": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from the revised records. Across 380 ReVSI scenes, Palimpsest scores 67.2, a gain of 19.9 points over direct video answering with the same model backbone. In a separate test of missing-object recovery, revisions triggered only by other questions improve the score by 7.21 points over the world before recovery. This amounts to 87% of the gain obtained when all questions are allowed to trigger recovery.",
-      "upvotes": 0,
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2611.40627",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2611.40627",
       "githubRepo": null
     }
   ]
