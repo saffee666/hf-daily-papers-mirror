@@ -109768,7 +109768,7 @@
       "upvotes": 0,
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-      "githubRepo": "",
+      "githubRepo": "https://github.com/EonHao/CertMem",
       "submittedBy": "yuzhe"
     },
     "2612.24502": {
@@ -110237,9 +110237,629 @@
       "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
       "githubRepo": "",
       "submittedBy": "howardhx"
+    },
+    "2612.27231": {
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "authors": [
+        "Shilong Zhang",
+        "Shoufa Chen",
+        "Yatai Ji",
+        "Hui Ding",
+        "Wei Peng",
+        "Fanny Yang",
+        "Lu Guo",
+        "Mindi Yuan",
+        "Wei Liu",
+        "Ping Luo"
+      ],
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "shilongz"
+    },
+    "2612.10899": {
+      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+      "authors": [
+        "Cheng Wan",
+        "Yongsen Mao",
+        "Zhiyang Dou",
+        "Haiping Wang",
+        "Yiheng Zhang",
+        "Guanghui Ma",
+        "Minhua Xu",
+        "Yuanzhi Gan",
+        "Yuan Liu",
+        "Wenping Wang"
+      ],
+      "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3D gap. However, existing methods often confine coding agents to limited stages of predefined 3D pipelines, severely limiting agents' capability. To address these limitations, we propose Mathes, a multi-agent harness framework that enables coding agents to flexibly orchestrate 3D modules and improve their use through experience. Specifically, 3D subagents autonomously orchestrate standardized 3D tool bricks into executable pipelines, review their results, and return reliable 3D evidence to the main agent, reducing tool orchestration overhead. Meanwhile, we design an evolving advisor to abstract past reconstruction issues and repair outcomes into reusable strategies, guiding agents to prioritize promising repairs. Extensive experiments on Mathes-Bench demonstrate that Mathes outperforms GPT-6 Astra across multiple metrics and generalizes across foundation models and consistently outperforms different coding harnesses.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/adamcwan/mathes",
+      "submittedBy": "Diff6652"
+    },
+    "2612.21769": {
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "authors": [
+        "Joowon Kim",
+        "Jung Hyun Lee",
+        "Joonsuk Park",
+        "Eunho Yang",
+        "Jeonghoon Kim"
+      ],
+      "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, while the commitment loss gradient opposes it for most encoder features. We propose Pull-Push Vector Quantization (PPVQ), which passes the reconstruction gradient to every code through a Gaussian kernel on its distance to the encoder feature. The gradient pulls a code toward the encoder feature when selecting that code would lower the loss and pushes it away otherwise. This pull-push gradient replaces the auxiliary losses, so PPVQ trains the whole tokenizer with the reconstruction loss alone and keeps every code in use. On ImageNet 256times256, replacing only the quantizer of FVQ and IBQ with PPVQ lowers rFID at every codebook size we test, and class-conditional AR models trained on PPVQ tokens reach lower gFID. When the tokenizer and the generator are trained jointly with GEAR, PPVQ lowers gFID by 18-30% relative to IBQ. Overall, PPVQ offers a way to train VQ tokenizers in which the reconstruction loss is the only training signal for every code.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "kjwispro"
+    },
+    "2612.23105": {
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "authors": [
+        "Shuai Liu",
+        "Jiawei Gu",
+        "Li Siyao",
+        "Lingdong Kong",
+        "Jingkang Yang",
+        "Ziwei Liu"
+      ],
+      "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/choiszt/context-for-vla",
+      "submittedBy": "Choiszt"
+    },
+    "2612.26075": {
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "authors": [
+        "Junwei Chen",
+        "Jinrui Zhang",
+        "Zhiyuan Qi",
+        "Lei Zhang"
+      ],
+      "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/PolyU-VCLab/StreamDuo",
+      "submittedBy": "VCLab-PolyU"
+    },
+    "2612.23913": {
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "authors": [
+        "Ziyu Shan",
+        "Xiao Ma",
+        "Gaoyuan Wu",
+        "Dikai Liu",
+        "Yatian Pang",
+        "Lu Shi",
+        "Daquan Zhou",
+        "Ruihua Zhang",
+        "Duomin Wang",
+        "Ming-Yu Liu",
+        "Ziwei Wang"
+      ],
+      "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "LevinShan"
+    },
+    "2612.26709": {
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "authors": [
+        "Yaqi Zhao",
+        "Zeyue Tian",
+        "Lin Wang",
+        "Mingzhe Zheng",
+        "Mengtian Li",
+        "Weijia Chen",
+        "Ziyu Wan",
+        "Qifeng Chen",
+        "Hongyu Liu"
+      ],
+      "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/NoizAI/AuraWorld",
+      "submittedBy": "MiaTiancai"
+    },
+    "2612.26255": {
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "authors": [
+        "Tao Zhang",
+        "Ziqi Zhang",
+        "Zongyang Ma",
+        "Kang Rong",
+        "Yuxin Yang",
+        "Nian Liu",
+        "Bing Li",
+        "Chunfeng Yuan",
+        "Dongnuan Cai",
+        "Yifan Sun",
+        "Fengyun Rao",
+        "Jing Lyu",
+        "Weiming Hu"
+      ],
+      "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making. We first build Jev by replacing the vocabulary prediction head of a pretrained Vision-Language Model with a linear decision head. Then the Jev model is fine-tuned on general vision-language understanding tasks to develop preliminary decision-making capabilities, and further trained on single step decisions from expert trajectories to adapt interactive tasks. Finally, reinforcement learning is applied using task-level rewards to improve long-horizon sequential action selection, with importance sampling over decision steps to reduce the computational cost of policy updates. Extensive experiments show that JevAgent ranks first in four of the six BALROG games, and also outperforms leading mobile GUI agents in step accuracy on AndroidControl and task success rate on AndroidWorld. These results highlight the potential of Jev-based agent systems for interactive tasks.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/taoszhang/JevAgent",
+      "submittedBy": "taoszhang"
+    },
+    "2612.27215": {
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "authors": [
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu",
+        "Julius Berner",
+        "Amirmojtaba Sabour",
+        "Liyuan Zhu",
+        "Alex Trevithick",
+        "Rafał Karp",
+        "Enting Liu",
+        "Shalini De Mello",
+        "Ismini Lourentzou",
+        "Arash Vahdat"
+      ],
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/NVlabs/fastgen",
+      "submittedBy": "julberner"
+    },
+    "2612.25838": {
+      "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+      "authors": [
+        "Arjhun Swaminathan",
+        "Alex Kreischer",
+        "Justin Szczepaniak",
+        "Joel Naoki Christoph"
+      ],
+      "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated risk of the model trained. However, the enforcement of such permits when developers can conceal both quantities remains underexplored. In this work, we model developers who strategically conceal compute, manipulate risk evaluations, or do both, and a regulator who sets an audit rate to disincentivise them from doing so. We derive the exact condition under which non-compliance is never profitable, along with a sufficient condition for a regulator who does not know how developers conceal compute or risk. We further show that capped fines, such as those in the EU AI Act, can limit deterrence to the point where no audit rate removes the incentive to cheat, if audits rarely recover both quantities and concealment is cheap. We also simulate the model and find that audit rates which deter each method of concealment separately can fail against a developer who conceals both quantities. These results indicate that audits for risk-weighted regulation need to be designed against joint concealment rather than individual concealment.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/compute-permits/joint-hiddenness",
+      "submittedBy": "Arjhun000"
+    },
+    "2612.11568": {
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "authors": [
+        "Yang Liu",
+        "Bo Wang",
+        "Enxi Wang",
+        "Luozhijie Jin",
+        "Yuqian Yao",
+        "Yikai Zhang",
+        "Xiaojie Li",
+        "Jianhan Liao",
+        "Yuchen Ni",
+        "Fengye Yuan",
+        "Xinchi Chen",
+        "Yining Zheng",
+        "Xipeng Qiu"
+      ],
+      "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/Linxi000/attention-misalignment",
+      "submittedBy": "LinXiii"
+    },
+    "2612.26190": {
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "authors": [
+        "Seohyun Lee",
+        "Dohwan Ko",
+        "Jihwan Park",
+        "Jinyoung Park",
+        "Sihyeon Kim",
+        "Joonmyung Choi",
+        "Jaewon Chu",
+        "Heera Kim",
+        "Noo-ri Kim",
+        "Minho Kim",
+        "Hyunwoo J. Kim"
+      ],
+      "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/mlvlab/VideoFoundry",
+      "submittedBy": "happy8825"
+    },
+    "2612.25663": {
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "authors": [
+        "Chengzhi Liu",
+        "Zhuo Liu",
+        "Yichen Guo",
+        "Yanqing Liu",
+        "Yuxiang Lai",
+        "Zhen Zhang",
+        "Xin Yu",
+        "Yuzhe Yang",
+        "Xin Eric Wang"
+      ],
+      "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose NavRSI, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce NavSkill, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/UCSB-AI/NavRSI",
+      "submittedBy": "LCZZZZ"
+    },
+    "2612.22300": {
+      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "authors": [
+        "Tao Cheng",
+        "Xingxuan Li",
+        "Yuanhang Lei",
+        "Weiran Shi",
+        "Minghao Feng",
+        "Zesong Yang",
+        "Hujun Bao",
+        "Zhaopeng Cui"
+      ],
+      "summary": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate camera poses hinder learning a compact, reusable representation. We present PoseSpecGS, a pose-aligned Gaussian splatting method with spectrum-response rendering for multimodal novel-view synthesis. Inspired by sensor spectral responses, we first introduce Spectrum-Response Rendering, which synthesizes modality-specific images from alpha-composited shared Gaussian spectral features using compact modality-channel response operators. To address pose inaccuracies, we further introduce Cross-Modal Alignment, which registers auxiliary-modality cameras to an RGB structure-from-motion backbone and jointly refines their poses and scene parameters using RGB-guided reprojection consistency, without known rig extrinsics or synchronized frame correspondences. The representation supports static and time-conditioned multimodal reconstruction. Moreover, shared response operators pretrained across scenes enable zero-shot one-to-multimodal transfer under RGB-only supervision. Experiments demonstrate state-of-the-art reconstruction quality on the evaluated benchmarks, with reduced model storage and fewer training iterations.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/zju3dv/PoseSpecGS",
+      "submittedBy": "EmergentTwilight"
+    },
+    "2612.26079": {
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "authors": [
+        "Tongxu Luo",
+        "Jiaxi Bi",
+        "Zilong Huang",
+        "Yuxuan Cheng",
+        "Chenglong Shi",
+        "Yuxin Chen",
+        "Yi Zhang",
+        "Minghao Wu",
+        "Ziang Ye",
+        "Tianjie Ju",
+        "Aiden Lin",
+        "Guo Zhu",
+        "Chenming Xu",
+        "Hejia Zhang",
+        "Shengnan Chen",
+        "Yibo Zhang",
+        "Shuyi Zhang",
+        "Hao Qin",
+        "Fan Bu",
+        "Longtai Xie",
+        "Xiaotong Zhang",
+        "Fei Xiong",
+        "Benyou Wang",
+        "Zhengyang Tang",
+        "Xierui Song"
+      ],
+      "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints. Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required: even GPT-6.2 Astra drops from 100.0% on L1 to 60.5% on L4, while six of ten models score below 15% on L4. Moreover, scaling test-time reasoning improves Information Use far more than Information Acquisition, and solved L4 tasks remain fragile across identical repeats. Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/bijiaxihh/Toy-Challenge",
+      "submittedBy": "Zeno-Luo"
+    },
+    "2612.21936": {
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "authors": [
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao",
+        "Zelong Yu",
+        "You Wu",
+        "Yuanbo Zhao",
+        "Chenxi Li",
+        "Litian Zhang",
+        "Yiming Hei",
+        "Lin Shi",
+        "Zhiwei Yu",
+        "Tian Tian",
+        "Huanran Wang",
+        "Zheng Liu",
+        "Qiwei Ye",
+        "Zhongyuan Wang"
+      ],
+      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "syangliu123"
+    },
+    "2612.24998": {
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "authors": [
+        "Chaojian Shi",
+        "Xulan Qiu",
+        "Hangxu Liu",
+        "Kaipeng Fang",
+        "Xuekun Jiang",
+        "Jinghao Yan",
+        "Jiafei Cao",
+        "Zhaoyang Lyu",
+        "Jiarong Xu",
+        "Yunsong Zhou"
+      ],
+      "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions. Camera projection, local 3D motion, and forward kinematics constrain the three adjacent links, respectively, holding every joint command accountable for the hand and object motion it produces. On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/Sage-PhysicalAI/Sage-DexMan",
+      "submittedBy": "YunsongZhou"
+    },
+    "2612.00919": {
+      "title": "Residual Ordered Action Tokenization",
+      "authors": [
+        "Kai Zhao",
+        "Zhixing Yang",
+        "Qihua Wu",
+        "Yaying Lei",
+        "Pudu He",
+        "Haoran Jiang",
+        "Enquan Yang",
+        "Wubang Yuan",
+        "Deng-Ping Fan",
+        "Dan Zeng"
+      ],
+      "summary": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning. Existing action tokenizers typically require generating the full sequence before decoding, sacrificing decoding flexibility. Ordered approaches such as Ordered Action Tokenization (OAT) address this by enabling progressive decoding and anytime inference. However, OAT relies on a single stage of finite scalar quantization, which inevitably loses fine action details. Simply expanding the vocabulary to compensate increases prediction difficulty and degrades policy performance. To overcome this limitation, we propose Residual Ordered Action Tokenization (ROAT), which enhances ordered action representations through residual refinement without enlarging the vocabulary. It combines Affine Residual Quantization to recover lost action details with Interleaved Pair Modeling to preserve anytime prefix decoding. Together, these designs substantially improve action reconstruction fidelity while retaining flexible autoregressive generation. Extensive experiments across four simulation benchmarks and two physical manipulation tasks show that ROAT achieves lower reconstruction error and outperforms existing baselines in task success rates, improving average simulation success by 9.5 percentage points over OAT. Moreover, these gains come with negligible parameter and computational overhead.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/intcomp/roat",
+      "submittedBy": "yangzhixing"
+    },
+    "2612.25599": {
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "authors": [
+        "Siqi Zhu",
+        "Zhanyang Jin",
+        "Suozhi Huang",
+        "Jiaxuan You"
+      ],
+      "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked token and raises its probability for 42\\% to 68\\% of generated tokens and replaces it for 3\\% to 22\\%. Gains in reasoning accuracy saturate near the default loop count, and the most likely next token stabilizes whether the hidden state converges, drifts, or cycles. Late loops still build representations for later tokens, which non-looped models build in their early layers. In our experiments, extending a chain of thought (CoT) raises reasoning accuracy more than adding loops at matched compute. Recurrence remains effective when reasoning length is constrained, and it allows the model to generate fewer tokens without losing accuracy. As predictions stabilize early, speculative decoding from early loops reduces latency, and cross-loop KV sharing increases throughput under a memory limit.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T23:06:26.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "zsqzz"
+    },
+    "2612.25095": {
+      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "authors": [
+        "Petr Shipitsin"
+      ],
+      "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompted Gemma-4-31B base model and its low-rank adaptation (LoRA) refuted 59/60 myths but affirmed only 34/60 truths. A tagless checking instruction gave correct spoken stance on 120/120 Russian items for both, and on 119/120 and 120/120 English items for the base and adapter. On the BF16 base, replacing the last prompt position at every layer with the state from the checked version of the same claim yielded correct spoken stance on 120/120 Russian and 118/120 English items. In a separate experiment, three flagship models prescribed weight edits from a trained adapter's spectral profile. The highest automatic strict score was 203/240, compared with 200 for a fixed ablation, 196 for base, 194 for the full adapter and 193 for a random mask. No tested weight-edit contrast passed Holm correction. A separate item-specific audit found factual errors in 222 of 3,505 stance-positive legacy replies. Three blinded flagship judges agreed more closely on stance than on explanation factuality (Fleiss' κ=0.937 and 0.513). Checking also shifted the persona's vocabulary, while judges rated checked replies as more natural than neutral stock on this sample.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "https://github.com/the-hugin/persona-truth-masking-bench",
+      "submittedBy": "shipitsin"
+    },
+    "2612.19947": {
+      "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+      "authors": [
+        "Zerui Yang",
+        "Quan Xue",
+        "Weikang Guo",
+        "Haolin Ruan",
+        "Chaorui Zhang",
+        "Xiyuan Wang",
+        "Xueyan Niu",
+        "Guangcheng Song",
+        "Weixi Zhang",
+        "Wei Han",
+        "Bo Bai"
+      ],
+      "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and evaluate four pretrained vision-language-action (VLA) policies across 90 tasks. On Meta-World MT50, SmolVLA reaches the goal in 52.6% of episodes but retains it in only 26.8% at the standard horizon. On LIBERO, the gap between goal attainment and retention reaches 12.0-15.1 percentage points (pp) for pi0.5, pi0, and OpenVLA-OFT at twice the standard horizon. Success lasting fewer than 10 consecutive steps accounts for only 1-6% of these regressions. We introduce risk-controlled internal stopping for frozen VLAs. A lightweight head reuses hidden states computed during action generation to predict whether the goal will remain satisfied after a 30-step physical hold. It requires no extra Transformer forward pass and runs in under 0.1 ms on CPU. We calibrate the stopping rule with Learn-then-Test at a 5% risk budget. In live closed-loop trials at the standard Meta-World horizon, conservative calibration raises post-hold success from 26.5% to 35.6%, rescuing 92 episodes at the cost of one premature-stop failure and reducing rollout time by 20.3%. Calibrating for counterfactual harm raises success to 39.8% and reduces rollout time by 32.2%. On LIBERO, stopping improves retention by 0.9-3.5 pp and cuts rollout time by 29.9-35.8% across all three policies at the standard horizon. Under conservative calibration on Meta-World, training on hold outcomes outperforms an otherwise identical instantaneous-success classifier by 2.9-4.9 pp. On unseen tasks, retention improves by 3.9-5.1 pp across all four policy-benchmark pairs. On seen LIBERO tasks, 28 paired comparisons detect no significant retention difference between frozen-policy stopping and LoRA stop fine-tuning.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "yaoge777"
+    },
+    "2612.14252": {
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+      "authors": [
+        "Daniel Wang",
+        "Lan Wang",
+        "Yu-Jhe Li",
+        "Ayush Jain",
+        "Phillip Lee",
+        "Ruxiao Duan",
+        "Patrick Rim",
+        "Jui-Hsin Lai",
+        "Leonidas Guibas",
+        "Alex Wong",
+        "Ming-Hsuan Yang"
+      ],
+      "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "dragonbreeze"
+    },
+    "2612.22634": {
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "authors": [
+        "Zifei Shan",
+        "Yao Zhou",
+        "Haolin Yan",
+        "Dahai Peng",
+        "Lifan Zhao",
+        "Jizhan Fang",
+        "Qian Chen"
+      ],
+      "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. The benchmark contains 15,696 text items across 8 domains and 80 tasks, with each item typed as categorical selection, binary judgment, or ordinal scoring. The tasks are adapted from established benchmarks, generated from programmatic rules, or extracted from agent trajectories and open-environment rollouts. For dataset quality control, we use two frontier language models to verify items through unanimous agreement, enforcing three-way agreement with reference labels where available. We evaluate 18 open-weight and proprietary decision models, with aggregate accuracy ranging from 44.3% to 76.2% with substantial headroom across both open and proprietary systems. Seventeen of the 18 decision models score lower on agent-native items than on adapted items, with the gap concentrated in long-trajectory completion verification. Multi-step failure localization and execution reflection triggering also remain key bottlenecks. At four matched parameter scales from 2B to 27B, the strongest dedicated decision model exceeds the corresponding direct-output Qwen3.5 judge by 6.0-8.3 percentage points. We release the benchmark, predictions, and scoring code to support evaluation of System-One models for agents.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "zifeishan"
+    },
+    "2612.19799": {
+      "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+      "authors": [
+        "Denys Iliash",
+        "Weikun Peng",
+        "Qirui Wu",
+        "Sicheng He",
+        "Unnat Jain",
+        "Rao Fu",
+        "Manolis Savva",
+        "Angel X. Chang"
+      ],
+      "summary": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline for full-body dexterous manipulation of articulated objects in furnished scenes. Our approach combines an analytical grasp search, guided by an articulation-aware affordance field and a learned wrist comfort model, with learned body pose and motion priors and a deformable hand model simulation for realistic forces and contacts during manipulation. On ParaHome, our pipeline almost triples simulation replay success, achieving 87% compared to 30% with the best baseline. Using our pipeline, we generate a synthetic dataset FullDexArt-Synth with 6.8 hours of interactions spanning 2566 objects across 36 categories and show that it is useful as training data on downstream tasks. Finally, we demonstrate that our grasp synthesis can be adapted to real-world robot grasp planning",
+      "upvotes": 0,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "https://github.com/3dlg-hcvc/fulldexart",
+      "submittedBy": "diliash"
+    },
+    "2612.24939": {
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "authors": [
+        "Jixin Yan",
+        "Simon Sinong Zhan",
+        "Yiyan Peng",
+        "Feishi Wang",
+        "Changhe Chen",
+        "Xiangyu Shi",
+        "Philip Wang",
+        "Ruohan Zhang",
+        "Manling Li",
+        "Qi Zhu"
+      ],
+      "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment; fast-slow synchronization updates object poses and asynchronously refines physics to curb drift; and repairs that work become skills for later episodes. We evaluate RehearseBot on eight long-horizon tasks and twelve safety tasks across three simulated benchmarks. On the long-horizon tasks, it achieves 75% task success versus 40% for the strongest baseline, while requiring 27% fewer robot executions per completed subtask than a no-sandbox variant. Formal task specifications improve rehearsal feedback and task success over natural-language specifications in these experiments. On ManiGuard, RehearseBot achieves 68.3% safe success versus 11.7% for the best fine-tuned policy.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "jixin831"
+    },
+    "2612.25016": {
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "authors": [
+        "Yidong Huang",
+        "Subhojyoti Mukherjee",
+        "Krishna Kumar Singh",
+        "Trung Bui",
+        "Branislav Kveton",
+        "Yong Jae Lee",
+        "Mohit Bansal"
+      ],
+      "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal structural consistency. By leveraging spatial masking, monocular depth estimation, and optical flow, IDEdit provides preservation signals that remain reliable under substantial appearance transformations. Moreover, beyond evaluation, we leverage these signals to improve video editing through preservation-guided data curation and reinforcement fine-tuning (RFT), where our 4D preservation score serves as a reward alongside instruction-following feedback. Across roughly 2,000 edited videos, IDEdit achieves the highest preservation failure detection AUROC among automatic metrics (0.835 overall), while showing stronger alignment with human preservation judgments across local and global edits. At the same training budget of 200K video pairs, filtering with IDEdit raises Kiwi-Edit's FiVE-Bench editing accuracy from 42.4% to 58.2% and reduces perceptual error in unedited regions. As an RFT reward, IDEdit nearly halves structure distance relative to base Kiwi-Edit (85.48 to 43.57). Human evaluators also favor the resulting edits for preservation, with a net preference margin of 35.8 percentage points over the base model.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "6kplus"
+    },
+    "2612.22969": {
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "authors": [
+        "Anirudh Khatry",
+        "Calvin Smith",
+        "Greg Durrett",
+        "Isil Dillig",
+        "Graham Neubig"
+      ],
+      "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
+      "upvotes": 0,
+      "publishedAt": "2026-09-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "https://github.com/OpenHands/SkillRefiner",
+      "submittedBy": "anirudhkhatry"
+    },
+    "2612.25075": {
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "authors": [
+        "Boris Knyazev",
+        "Urban Lutz",
+        "Damian Falk",
+        "David Jin",
+        "Aron Asefaw",
+        "Léo Meynent",
+        "Moritz Grävinghoff",
+        "Tobias Ettling",
+        "Konstantinos Tzevelekakis",
+        "Rico Städeli",
+        "Damian Borth"
+      ],
+      "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pretrained with a reconstruction objective, it shows several capabilities out of the box: (i) Embedding, (ii) Reconstruction and refinement, and (iii) Latent optimization. Larger Theta models are better on most tasks, and at equal compute a larger model helps more than more training tokens.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "https://github.com/weightspacelabs/theta",
+      "submittedBy": "bknyaz"
+    },
+    "2612.12715": {
+      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+      "authors": [
+        "Barry Menglong Yao",
+        "Zaishuo Xia",
+        "Dechen Gao",
+        "Gang Cheng",
+        "Lifu Huang"
+      ],
+      "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously improving such planners remains challenging: existing approaches rely on either costly simulation environments that suffer from sim-to-real gaps or fixed annotated video datasets that cannot adapt to a planner's evolving weaknesses. We propose STAMP, a two-stage proposer-planner co-evolution framework that adaptively synthesizes training tasks to address these limitations. In Stage 1, we optimize the proposer's task distribution using two complementary rewards: a difficulty-anchor reward that prioritizes feasible tasks near the planner's current capability, and a state-aware reward that identifies tasks whose difficulty stems from insufficient understanding of the underlying world state. In Stage 2, we sample targeted tasks from the adapted distribution and train the planner using a Thought-Action-State format that explicitly models action reasoning and state transitions. By alternating these stages, STAMP progressively adapts its training distribution to the planner's evolving capabilities. We evaluate STAMP on five datasets spanning three domains: video-based goal-oriented planning, visual puzzle solving, and embodied robot manipulation. Without directly training the planner on annotated benchmark videos, STAMP consistently outperforms untargeted task synthesis and achieves competitive or superior performance against strong baselines. Ablation studies further demonstrate the contributions of the proposed components and the benefits of iterative co-evolution. These results establish adaptive, state-aware task synthesis as a promising direction for continually improving multimodal planning beyond fixed annotated training datasets.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "Barry-Menglong-Yao"
+    },
+    "2612.25078": {
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "authors": [
+        "Yasmin Moslem",
+        "John D. Kelleher"
+      ],
+      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU families, models, and attention designs from 3,286 runs of the public InferenceX benchmark. We then test the methods blind on five batches of our own measurements on eleven GPUs, released as ServeRoofline-Bench. Near the training data, the learned methods have median TPOT errors of 11.7 to 12.4%, against 68.5% for the bound. On our runs, corrections trained on InferenceX alone overestimate latency on about nine runs in ten. Most InferenceX runs serve large models on four or eight GPUs and stay far below the bound, while most of ours use one or two GPUs and come close to it. Adding 530 of our runs to the InferenceX training data reduces the correction's median error from 63.0% to 11.5% on three GPUs absent from all training data, with models that are in our training runs. Scored on held-out InferenceX runs, the same addition significantly lowers the error at three of the six hold-out levels and raises it by 2.7 points at one. With one short run on the target GPU, rescaling the bound gives a median error below 7% in every blind test on NVIDIA GPUs, and 21.7 to 23.3% on AMD MI350X. On our NVIDIA runs, a correction trained on similar runs has a lower median error than the bound alone in every blind test where it was scored. We also release ServeRoofline, a tool that estimates TPOT before a deployment is measured, with or without one run on the target GPU.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "https://github.com/ymoslem/ServeRoofline",
+      "submittedBy": "ymoslem"
+    },
+    "2612.12963": {
+      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+      "authors": [
+        "Weikai Huang",
+        "Jieyu Zhang",
+        "Sijun Li",
+        "Bowen Wen",
+        "Baicheng Wu",
+        "Gehao Zhang",
+        "Bharath Hariharan",
+        "Zhongzheng Ren",
+        "Ranjay Krishna"
+      ],
+      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track 3D objects by combining 2D tracking methods with single-frame 3D detection, independently estimating geometry in each frame fails to exploit information accumulated across observations. We introduce WildTrack3D, a model for promptable in-the-wild 3D object tracking that maintains both object identity and geometric information over time. WildTrack3D combines a promptable video tracker with a depth-anchored 3D prediction head and an object-centric 3D memory of earlier frames, which keeps the predicted boxes consistent over time. To support training across diverse objects and motion patterns, we introduce WildTrack3D-2M, a collection of 238K videos and 2.29M object tracks from fourteen sources, including four newly constructed datasets. WildTrack3D substantially outperforms the strongest baseline, a promptable 2D tracker whose masks are lifted to 3D boxes with depth in every frame, achieving 37.4 vs. 26.6 3D AUC with depth input on evaluation datasets drawn from training domains and 49.0 vs. 30.5 on datasets excluded from video training. We will release our code, models, and the newly constructed datasets.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+      "githubRepo": "https://github.com/weikaih04/wildtrack3d",
+      "submittedBy": "weikaih"
     }
   },
   "dates": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-14",
@@ -110328,7 +110948,6 @@
     "2026-09-21",
     "2026-09-20",
     "2026-09-19",
-    "2026-09-18",
-    "2026-09-17"
+    "2026-09-18"
   ]
 }
