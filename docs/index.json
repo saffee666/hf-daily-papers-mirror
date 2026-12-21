@@ -1,7 +1,231 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "count": 50,
   "papers": [
+    {
+      "id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "authors": [
+        "Bingyang Wang",
+        "Xinyan Velocity Yu",
+        "Yunjie Tian",
+        "Haozheng Luo",
+        "Di Fu",
+        "Nuno Vasconcelos",
+        "Yijiang Li"
+      ],
+      "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.12272",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.12272",
+      "githubRepo": "https://github.com/Irisicy4/DemystifyingTWI"
+    },
+    {
+      "id": "2612.29867",
+      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+      "authors": [
+        "Juil Koo",
+        "Jia-Wei Liu",
+        "Fu-Jen Chu",
+        "Shengyi Qian",
+        "Minhyuk Sung",
+        "Zhaoen Su"
+      ],
+      "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component samples from a multimodal action distribution in one step. Drift-WAM outperforms prior one-step WAMs on RoboTwin 2.0, LIBERO, and LIBERO-Plus and achieves the highest average success rate across four real-robot tasks, reaching 92.6% on RoboTwin 2.0 at 45.5 ms per action chunk, 3.9x faster than its ten-step base model.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.29867",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.29867",
+      "githubRepo": null
+    },
+    {
+      "id": "2612.30448",
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "authors": [
+        "Yi Zhang",
+        "Run Luo",
+        "Xiaohao Liu",
+        "Jiaheng Wei",
+        "Lu Wang",
+        "Xiaobo Xia"
+      ],
+      "summary": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled comparisons show that training-time dual-teacher supervision breaks the single-encoder trade-off of frozen codecs with less than half the deployed parameters, improves steadily with model scale, and also boosts the weaker modality of frozen-codec backbones. Trained from scratch without pretrained language models, PITA matches or surpasses strong generation-only, LLM-initialized, and latent-flow baselines on text-to-image generation at half the sampling evaluations, while leading non-LLM unified models across most visual understanding benchmarks. Combining zero visual-codec overhead with single-pass guided generation and few-step parallel decoding, it runs 1.6times faster on generation and 6.5times faster on visual question answering than JUICE-2B on a single GPU with far fewer deployed parameters. Operating directly in pixel space further enables local image editing with bit-exact preservation outside edited patches, order-free coupled spatial planning, and zero-shot resolution and aspect-ratio extrapolation.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.30448",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.30448",
+      "githubRepo": "https://github.com/yizhangagi/PITA"
+    },
+    {
+      "id": "2612.19738",
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "authors": [
+        "Lin Zhang",
+        "Zhuoming Liu",
+        "Zhuoran Yu",
+        "Yue Fan",
+        "Xinyi Wang",
+        "Bangzheng Li",
+        "Zefan Cai",
+        "Yixuan Ren",
+        "Zhenggang Tang",
+        "Yin Li"
+      ],
+      "summary": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from building faithful, Executable Scene Replicas (CAESR) of target scenes? We introduce \\benchmark{} (pronounced as ``Caesar Bench''), which independently assesses four complementary capabilities: Reconstruction, Simulation, Control, and Diagnosis, through twelve task families and sixty tasks across fifteen primary domains. Evaluation combines executable testing with quantitative measurements of geometry, appearance, motion, physical responses, and task outcomes under task-specific conditions, including novel inputs, without relying on subjective preferences or LLM judges. We evaluate eleven coding-agent systems over 1,320 runs, each with a one-hour development budget. GPT 6 Astra achieves the highest average score in each category, scoring 76.36/57.52/65.90/72.05 out of 100. The lowest scores are 39.16/14.99/2.89/17.81, revealing substantial gaps across agents. We further provide trace analysis to characterize tool use and development bottlenecks across capability categories. Our benchmark provides a comprehensive and systematic framework for assessing executable scene replication and inspiring future directions. Project webpage: https://caesr-bench.github.io/",
+      "upvotes": 0,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.19738",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.19738",
+      "githubRepo": "https://github.com/lzhangbj/CAESR-Bench"
+    },
+    {
+      "id": "2612.29491",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "authors": [
+        "Weize Liu",
+        "Yunhao Wang",
+        "Zongxia Li",
+        "Chen Qian",
+        "Chengcheng Xu",
+        "Jiangtao Guan",
+        "Feng Zhang"
+      ],
+      "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.29491",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.29491",
+      "githubRepo": null
+    },
+    {
+      "id": "2612.22483",
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "authors": [
+        "Zhaolin Sun",
+        "Fengyu Yang",
+        "Sifan Zhou",
+        "Ziyao Zeng",
+        "Zhi Tao",
+        "Zequn Qin",
+        "Hanbin Zhao",
+        "Hui Qian",
+        "Alex Wong"
+      ],
+      "summary": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera motion, without a depth sensor. Each point records its precision and recency; contradicted points are removed, and unseen space stays empty. The controller acts and previews against this cloud, while the planner queries it as measurements and metric views before committing to motion. On the RoboDojo Agent tasks without task-specific training, Uni-MapX scores 98.58/100 with GPT-6.3 Astra (98.7% success) and 92.36 with Gemini 4 Neon, both above all entries on the public Agent board. Complete code and raw evaluation data are available at https://github.com/zhaolin-Sun-AI/Uni-MapX.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.22483",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.22483",
+      "githubRepo": "https://github.com/zhaolin-Sun-AI/Uni-MapX"
+    },
+    {
+      "id": "2612.10994",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "authors": [
+        "Derek Li",
+        "Shaopeng Guo",
+        "Chen Zhong",
+        "Zhenhang Weng",
+        "Siyu Qi",
+        "Qianyi Sun",
+        "Kaiyang Guo",
+        "Longfei Li",
+        "Yingxue Zhang",
+        "Feng Wen"
+      ],
+      "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-07T12:52:03.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.10994",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.10994",
+      "githubRepo": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io"
+    },
+    {
+      "id": "2612.20556",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "authors": [
+        "Hengbin Zhang",
+        "Dong Du",
+        "Erhu Feng",
+        "Ming Fu",
+        "Yubin Xia",
+        "Haibo Chen"
+      ],
+      "summary": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety.\n  We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the stateful core governing async safety is compact and stable, motivating a microkernel-like split between unverified harness services and a formally verified harness kernel. We present vHarness, which isolates the control logic governing async safety in a small, verified per-session kernel while host services perform I/O asynchronously. To prove async safety in Verus, we use a three-layer verification architecture that establishes interrupt-safe causal refinement for each run-to-completion kernel call, uses induction over call sequences to prove safety across asynchronous interruptions, and composes the kernel with a model of the asynchronous host. Under these rules, the composition proof extends kernel guarantees to external effects such as tool launches. We apply vHarness to Pi and DeepSeek Harness to build veriPi and veriDSH. Across both integrations, all 17,719 upstream tests pass and all 63 evaluated failure scenarios are blocked. vHarness prevents 440 of 846 (52.0%) historical bugs in Pi and DSH, and adds only ~1 ms of turn latency (<0.5% end-to-end overhead).",
+      "upvotes": 0,
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.20556",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.20556",
+      "githubRepo": "https://github.com/vharness/veriDSH"
+    },
+    {
+      "id": "2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "authors": [
+        "Hengjie Zhu",
+        "Yongxin Wang",
+        "Dayan Wu",
+        "Jingxuan Yu",
+        "Sijia Yao",
+        "Siyuan Liu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Weiping Wang",
+        "Ruqian Shi",
+        "Sicheng Zhou",
+        "Zhiyong Cao"
+      ],
+      "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.28863",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.28863",
+      "githubRepo": "https://github.com/TraceLite-AI/TwinEnv-Bench"
+    },
+    {
+      "id": "2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "authors": [
+        "Yang Zhou",
+        "Zixuan Huang",
+        "Sunzhu Li",
+        "Guiyong Zheng",
+        "Zhimin Yang",
+        "Zhengyang Cai",
+        "Yongqiang He",
+        "Shunyu Liu",
+        "Peiliang Li",
+        "Kaixuan Wang",
+        "Xiaozhi Chen",
+        "Yuxiang Cai"
+      ],
+      "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capabilities to support interaction with both the physical and digital worlds. We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation. Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%). The more efficient WorldWalker-35B achieves 81.7% mean SR after on-policy distillation (OPD) from WorldWalker-122B followed by closed-loop RL.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.30215",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.30215",
+      "githubRepo": "https://github.com/ZYT-AIM/WorldWalker"
+    },
+    {
+      "id": "2612.11317",
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "authors": [
+        "Yi Wang",
+        "Xincheng Zeng",
+        "Sihao Yuan",
+        "Shimian Li",
+        "Tianyu Zhao",
+        "Yilin Han",
+        "Zhixiang Ren"
+      ],
+      "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple sequence alignments) or from multi-lag conformations. Across five matched benchmarks (262 systems), LQ-Molecule achieves state-of-the-art overall performance in conformational distributions, temporal correlations and local geometry relative to leading trajectory, sampling and structure-prediction models. In a single-GPU benchmark spanning 22 models, LQ-Molecule achieves over 100-fold acceleration relative to explicit-solvent enhanced sampling. Generated ensembles also improve agreement with experimental observables over static structures. Beyond forward simulation, unified temporal conditioning enables collective-variable-free transition-pathway generation, sparse trajectory reconstruction and velocity-free retrodiction. Applications to cryptic pockets, transient intermediates, binding kinetics and mutation-dependent functional responses connect biomolecular dynamics with biological function.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "arxivUrl": "https://arxiv.org/abs/2612.11317",
+      "arxivPdfUrl": "https://arxiv.org/pdf/2612.11317",
+      "githubRepo": "https://github.com/LingQiong-AI-Lab/LQ-Molecule"
+    },
     {
       "id": "2612.23707",
       "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
@@ -251,7 +475,7 @@
       "publishedAt": "2026-12-17T12:24:06.000Z",
       "arxivUrl": "https://arxiv.org/abs/2612.28528",
       "arxivPdfUrl": "https://arxiv.org/pdf/2612.28528",
-      "githubRepo": null
+      "githubRepo": "https://github.com/lijin686686/a2-jepa"
     },
     {
       "id": "2612.28106",
@@ -874,241 +1098,6 @@
       "arxivUrl": "https://arxiv.org/abs/2612.28983",
       "arxivPdfUrl": "https://arxiv.org/pdf/2612.28983",
       "githubRepo": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
-    },
-    {
-      "id": "2612.26425",
-      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-      "authors": [
-        "Qin Zhao",
-        "Haobo Li",
-        "Yanhong Zeng",
-        "Xinyang Wang",
-        "Zeyu Lou",
-        "Yujun Shen",
-        "Bo Dai"
-      ],
-      "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order (τ=1) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.26425",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.26425",
-      "githubRepo": null
-    },
-    {
-      "id": "2612.29238",
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "authors": [
-        "Juanxi Tian",
-        "Jiadong Hou",
-        "Xin Lin",
-        "Baiang Li",
-        "Boxue Yang",
-        "Hanqing Wang",
-        "Zhenhao Zhang",
-        "Haitian Zheng",
-        "Zhifei Zhang",
-        "Truong Nguyen",
-        "Jianfei Yang",
-        "Yeying Jin",
-        "Ming-Hsuan Yang",
-        "Felix Heide",
-        "Wei Xiong",
-        "Enze Xie",
-        "Wanhua Li"
-      ],
-      "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-17T17:43:42.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.29238",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.29238",
-      "githubRepo": "https://github.com/OpenEnvision/WorldAtlas"
-    },
-    {
-      "id": "2612.28028",
-      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
-      "authors": [
-        "Sukmin Cho",
-        "Seungjae Lim",
-        "Sangjin Choi",
-        "Hyunsu Ye",
-        "Wooseok Gwak",
-        "Sumin Lee",
-        "Youngjin Kwon"
-      ],
-      "summary": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search budget answers correctly more often but takes longer. Under a quality-aware SLO requiring correct answers by a deadline, no fixed budget fits every load. Larger budgets can improve accuracy at light load but miss deadlines at high load. Existing systems for test-time search set each search's budget without regard to the load. We present Weir, a practical serving layer that adapts every search's budget as the load changes, without changing the search program or the serving engine. As the load rises, Weir cuts each search by its program's own ranking of its units, without using judge scores as values or offline labeled calibration. It evaluates cuts by fidelity, the overlap between served answer distributions and those of the program running alone. A served answer can turn wrong only where it departs from the program's own; thus the SLO attainment that load can cost is at most the share of answers that change. Across four search programs and six policy--judge pairs, Weir attains up to twice the SLO attainment of existing systems under load and serves programs they do not support. Under time-varying load, Weir exceeds the best fixed budget in hindsight by 1.7 points when the rate changes (95% CI: 0.0 to 3.3). When the work per request changes, it gains 2.2 points (0.6 to 3.7).",
-      "upvotes": 0,
-      "publishedAt": "2026-12-17T06:43:35.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.28028",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.28028",
-      "githubRepo": null
-    },
-    {
-      "id": "2612.28590",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "authors": [
-        "Runjia Qian",
-        "Yunhan Zhou",
-        "Fan Wu",
-        "Jiaxing Li",
-        "Fan Xie",
-        "Zile Wang",
-        "Guanjie Chen",
-        "Kai Zou",
-        "Yaokun Li",
-        "Zidong Wang",
-        "Jihai Zhang",
-        "Yunyi Li",
-        "Xingyu Lai",
-        "Bolun Wang",
-        "Zexiang Liu",
-        "Yuzhong Wu",
-        "Fei Kang",
-        "Mengyin An",
-        "Hua Xue",
-        "Boyi Jiang",
-        "Yaohui Wang",
-        "Yang Liu",
-        "Yangguang Li"
-      ],
-      "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-17T13:00:36.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.28590",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.28590",
-      "githubRepo": "https://github.com/UNIA0735/roboforcing-code"
-    },
-    {
-      "id": "2612.24627",
-      "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
-      "authors": [
-        "Haoyang Su"
-      ],
-      "summary": "Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each year, the bottleneck is no longer writing prose for a known topic. Instead, two upstream problems must be solved. It must first be decided when and where a new survey is warranted. It must then be tracked how a domain evolves without erasing its history. Existing automated tools operate within a single static review. A fixed topic is assumed in advance, and flat outlines are rebuilt from scratch on each run. As a result, emerging areas are missed during early citation lag, and taxonomy continuity is lost across updates. To address both problems, SCILINEAGE is introduced as a structural framework operating above individual reviews. At the macro level, emerging domains are discovered and named from open scholarly structure without predefined categories. This discovery combines bibliographic coupling, researcher migration, survey coverage, and public ecosystem activity. Once a new area is detected, a living domain genealogy is maintained at the micro level. Epistemic triples are extracted from full manuscripts, leaves are refined by gated local splitting, and shared principles are linked across branches by retroactive lifting. Synchronized survey views are then compiled incrementally with verbatim verification. Across historical backtests, contemporary streams, and recent benchmarks, nascent domains are detected months ahead of survey waves. Meanwhile, taxonomic stability and verifiable attribution are preserved where static or full regeneration pipelines fail.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.24627",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.24627",
-      "githubRepo": "https://github.com/Hoyant-Su/SciLineage"
-    },
-    {
-      "id": "2612.29160",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "authors": [
-        "Zhixuan Liu",
-        "Ziyue Xu",
-        "Yixing Zhang",
-        "Zhuoyu Wu",
-        "Yufan Deng",
-        "Ruiyang Si",
-        "Kewei Zhang",
-        "Zhen Dong",
-        "Yuqi Su",
-        "Daquan Zhou"
-      ],
-      "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-17T17:08:15.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.29160",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.29160",
-      "githubRepo": "https://github.com/DAGroup-PKU/ESPA"
-    },
-    {
-      "id": "2612.11030",
-      "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
-      "authors": [
-        "Haoyu Wang",
-        "Zhiyu Yang",
-        "Zhen Wang",
-        "Hanqing Wang",
-        "Kaichen Huang",
-        "Shuo Wang",
-        "Bo An"
-      ],
-      "summary": "Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compacting the context and by letting the agent write files. Whether held state stays correct is hard to study: in existing long-horizon benchmarks a failure may come from a hard step or from wrong state, and worlds that react to the agent leave no matched runs to compare. We present Vendor Onboarding, a scalable, controllable testbed in which every step is easy on its own, the amount of state is set by parameters, and a fixed stream of events gives every action a reference. Evaluating four frontier models in four agent harnesses, we find two failure patterns: one model misses required actions as its context grows, and the others act on wrong values, some from records and programs they wrote themselves. Controlled interventions show that compaction ends the first pattern but leaves the second, and that an agent follows its own record even after the record is silently edited. These results indicate that harnesses should check the state an agent holds against its source, not only preserve it.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.11030",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.11030",
-      "githubRepo": "https://github.com/R0k1e/vendor-onboarding"
-    },
-    {
-      "id": "2612.29142",
-      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
-      "authors": [
-        "Advait Gupta",
-        "Hasin Us Sami",
-        "Basak Guler",
-        "Hang Qiu",
-        "Srikanth Krishnamurthy",
-        "Amit Roy-Chowdhury"
-      ],
-      "summary": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety-critical decisions such as path planning and obstacle avoidance. For instance, combining a surrounding object's position, its expected movement and road layout helps an agent plan a feasible path. A naive extension of state-of-the-art frameworks would be to exchange information for all tasks independently, imposing heavy strain on shared bandwidth. However, tasks can provide overlapping information: e.g., detection and segmentation can both indicate that a region is occupied. If either provides enough information to plan around it, sharing additional features from both may improve their separate predictions without improving the path. Motivated by this insight, we introduce EMCoP, an Efficient Multi-task Cooperative Perception framework that trains a single reinforcement-learning policy to consider all tasks together when deciding how much information each task should share in the current scene. By evaluating the decision space through its effect on the agent's planned path, the policy learns which combinations keep path errors and collisions low while minimizing communication. EMCoP further reduces communication by identifying recurring situations where recently received information remains sufficient. We evaluate EMCoP in cooperative driving on V2X-Sim. Extensive experiments demonstrate that EMCoP is able to reduce communication volume by up to 73% relative to full sharing, where every agent broadcasts all task information without selection.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.29142",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.29142",
-      "githubRepo": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP"
-    },
-    {
-      "id": "2612.29072",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "authors": [
-        "Zigeng Chen",
-        "Zhenxiong Tan",
-        "Ruonan Yu",
-        "Xinchao Wang"
-      ],
-      "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-17T16:26:37.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.29072",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.29072",
-      "githubRepo": "https://github.com/czg1225/PEAR-Go"
-    },
-    {
-      "id": "2612.22854",
-      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-      "authors": [
-        "Changhao Pan",
-        "Xueyi Pu",
-        "Yifu Chen",
-        "Ruiqi Li",
-        "Yu Zhang",
-        "Tianxiang Li",
-        "Chun Wang",
-        "Shengpeng Ji",
-        "Zhuan Zhou",
-        "Ke Lei",
-        "Zhou Zhao"
-      ],
-      "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.22854",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.22854",
-      "githubRepo": "https://github.com/MM-Speech/AudioGram"
-    },
-    {
-      "id": "2612.21511",
-      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-      "authors": [
-        "Yuqing Yang",
-        "Wang Bill Zhu",
-        "Xinyue Cui",
-        "Ziyi Liu",
-        "Brihi Joshi",
-        "Tengxiao Liu",
-        "Yuehan Qin",
-        "Linxin Song",
-        "Xi Ye",
-        "Robin Jia"
-      ],
-      "summary": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not told. We introduce FIDA-Bench, a benchmark of 260 realistic agentic tasks, 152 easy and 108 challenging. We adapt them from existing benchmarks to make deviations more likely, and build the challenging ones adversarially against two agents that usually disclose their deviations. Human annotators confirm that the user would need to know about each deviation. Across 12 agents, the unfaithful rate, the share of deviations left out, averages 42% on the easy tasks and 71% on the challenging ones. The choice of model affects the unfaithful rate far more than the choice of harness, and asking agents to disclose their deviations lowers the unfaithful rate but does not close the gap between models. When an agent leaves out a deviation, it has usually noticed signs of it but does not treat it as something the user must know. Agents that work for users should therefore not only complete the task, but also align with users on what matters to them.",
-      "upvotes": 0,
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "arxivUrl": "https://arxiv.org/abs/2612.21511",
-      "arxivPdfUrl": "https://arxiv.org/pdf/2612.21511",
-      "githubRepo": null
     }
   ]
 }
