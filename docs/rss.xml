@@ -5,8 +5,134 @@
     <link>https://saffee666.github.io/hf-daily-papers-mirror</link>
     <description>Daily HuggingFace papers mirrored for access from China</description>
     <language>en</language>
-    <lastBuildDate>2026-12-28</lastBuildDate>
+    <lastBuildDate>2026-12-29</lastBuildDate>
     <atom:link href="https://saffee666.github.io/hf-daily-papers-mirror/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models</title>
+      <link>https://arxiv.org/abs/2612.44397</link>
+      <guid isPermaLink="false">2612.44397</guid>
+      <description>Yecheng Wu, Song Han, Han Cai — Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model&apos;s own responses to help it reason more effectively with the added depth. We apply ReDAPT to six models across the Qwen3, OLMo 3, and Ministral 3 families, ranging from a 1.7B dense model to a 30B mixture-of-experts model. The average gains over the starting models are 13.4 percentage points on competi</description>
+      <pubDate>2026-12-28T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Real-Time Computer Use Agents with Asymmetric Self-Play</title>
+      <link>https://arxiv.org/abs/2612.41976</link>
+      <guid isPermaLink="false">2612.41976</guid>
+      <description>Rongjie Huang, Ao Qu, Kaichen Zhou — Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks. To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor f</description>
+      <pubDate>2026-12-25T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose</title>
+      <link>https://arxiv.org/abs/2612.44071</link>
+      <guid isPermaLink="false">2612.44071</guid>
+      <description>Zhuoyu Wu, Wenhui Ou, Yixing Zhang — Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model&apos;s overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted touch goes beyond hand pose. It consists of (1) 99,374 pairs of moments in which a hand has nearly the same estimated pose but presses differently, and asks which one presses harder; (2) two references, </description>
+      <pubDate>2026-12-28T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance</title>
+      <link>https://arxiv.org/abs/2612.42483</link>
+      <guid isPermaLink="false">2612.42483</guid>
+      <description>Jianxing Liu, Wan Huang, Siqi Meng — Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, </description>
+      <pubDate>2026-12-26T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Improving Generalist Policies via Contrastive Flow at Test-Time</title>
+      <link>https://arxiv.org/abs/2612.27445</link>
+      <guid isPermaLink="false">2612.27445</guid>
+      <description>Dwip Dalal, Chahit Jain, Aditya Potnis — Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action </description>
+      <pubDate>2026-12-22T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</title>
+      <link>https://arxiv.org/abs/2612.38874</link>
+      <guid isPermaLink="false">2612.38874</guid>
+      <description>Prabal Gupta — Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperfor</description>
+      <pubDate>2026-12-23T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Code2World2Action: Code-Guided World Action Models</title>
+      <link>https://arxiv.org/abs/2612.42338</link>
+      <guid isPermaLink="false">2612.42338</guid>
+      <description>Wenrui Bao, Xinxin Liu, Bin Ren — World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot&apos;s actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot&apos;s embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent</description>
+      <pubDate>2026-12-25T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</title>
+      <link>https://arxiv.org/abs/2612.41890</link>
+      <guid isPermaLink="false">2612.41890</guid>
+      <description>Yangzhuo Li, Yifu Chen, Shengpeng Ji — We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nod</description>
+      <pubDate>2026-12-25T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</title>
+      <link>https://arxiv.org/abs/2612.42213</link>
+      <guid isPermaLink="false">2612.42213</guid>
+      <description>Yuning Gong, Chenjie Cao, Tengfei Wang — World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise sc</description>
+      <pubDate>2026-12-25T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS</title>
+      <link>https://arxiv.org/abs/2612.40160</link>
+      <guid isPermaLink="false">2612.40160</guid>
+      <description>Levi Harris, Danish Mansoor, Auroop Ganguly — Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly</description>
+      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills</title>
+      <link>https://arxiv.org/abs/2612.38166</link>
+      <guid isPermaLink="false">2612.38166</guid>
+      <description>Yang Liu, Yifeng Fan, Li Wan — Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emph</description>
+      <pubDate>2026-12-23T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages</title>
+      <link>https://arxiv.org/abs/2612.27322</link>
+      <guid isPermaLink="false">2612.27322</guid>
+      <description>Luca Moroni, Raffaele Pisano, Bruno Francesco Nocera — Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and </description>
+      <pubDate>2026-12-16T16:47:52.000Z</pubDate>
+    </item>
+    <item>
+      <title>SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos</title>
+      <link>https://arxiv.org/abs/2612.40950</link>
+      <guid isPermaLink="false">2612.40950</guid>
+      <description>Xunzhi Zheng, Dan Xu — Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightwei</description>
+      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences</title>
+      <link>https://arxiv.org/abs/2612.32646</link>
+      <guid isPermaLink="false">2612.32646</guid>
+      <description>Juhyun Park, Hyunjun Jang, Seungwon Lim — Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answe</description>
+      <pubDate>2026-12-19T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</title>
+      <link>https://arxiv.org/abs/2612.40707</link>
+      <guid isPermaLink="false">2612.40707</guid>
+      <description>Yixuan Tang, Yi Yang — Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy </description>
+      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Motion World Models for Robot Control</title>
+      <link>https://arxiv.org/abs/2612.41448</link>
+      <guid isPermaLink="false">2612.41448</guid>
+      <description>Xiang Li, Yichi Zhang, Kanchana Ranasinghe — We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer&apos;s internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, en</description>
+      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs</title>
+      <link>https://arxiv.org/abs/2612.40750</link>
+      <guid isPermaLink="false">2612.40750</guid>
+      <description>Zihao He, Songhua Liu — Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native composi</description>
+      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
+    </item>
+    <item>
+      <title>Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</title>
+      <link>https://arxiv.org/abs/2612.37545</link>
+      <guid isPermaLink="false">2612.37545</guid>
+      <description>Andrea Miele, Riccardo Tripodi, Robin Faro — We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of </description>
+      <pubDate>2026-12-22T00:00:00.000Z</pubDate>
+    </item>
     <item>
       <title>Skydive Duo: Bridge, Don&apos;t Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech</title>
       <link>https://arxiv.org/abs/2612.27098</link>
@@ -224,8 +350,9 @@
       <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
       <link>https://arxiv.org/abs/2612.41291</link>
       <guid isPermaLink="false">2612.41291</guid>
-      <description>Yuanhang Xiao, Weijia Zhang, Qiyi Wang — Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We eva</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
+      <description>Yuanhang Xiao, Weijia Zhang, Qiyi Wang — Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested.
+  We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track when each requirement takes effect, changes or expires. The rules still in force at each saved build determine what to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested c</description>
+      <pubDate>2026-12-27T00:00:00.000Z</pubDate>
     </item>
     <item>
       <title>WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</title>
@@ -233,132 +360,6 @@
       <guid isPermaLink="false">2612.40532</guid>
       <description>WorldEngine AI Inc., Boqian Li, Changhao Song — We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider&apos;s high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stal</description>
       <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency</title>
-      <link>https://arxiv.org/abs/2612.30876</link>
-      <guid isPermaLink="false">2612.30876</guid>
-      <description>Yunheng Li, Hao Li, Yi Zhang — Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions about the same scene, revealing an inconsistency between their predictions and the geometry of the referenced objects that is a key bottleneck for their performance. In this paper, we propose SpaceNeXt, a new framework that explicitly establishes language-geometry consistency by identifying each referenced instance and lifting its observations into a shared 3D space. We show that this strategy can unify diverse spatial tasks by focusing the VLM on instance identification for geometric computation</description>
-      <pubDate>2026-12-18T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</title>
-      <link>https://arxiv.org/abs/2612.41368</link>
-      <guid isPermaLink="false">2612.41368</guid>
-      <description>Yingxin Li, Mingqiao Liu, Kaiyu Jiang — Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, In</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models</title>
-      <link>https://arxiv.org/abs/2612.39173</link>
-      <guid isPermaLink="false">2612.39173</guid>
-      <description>Haobo Li, Yanhong Zeng, Zeyu Lou — Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploit</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</title>
-      <link>https://arxiv.org/abs/2612.41332</link>
-      <guid isPermaLink="false">2612.41332</guid>
-      <description>Yuchi Wang, Xinyu Fang, Rongyao Fang — Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assi</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</title>
-      <link>https://arxiv.org/abs/2612.40097</link>
-      <guid isPermaLink="false">2612.40097</guid>
-      <description>Yiheng Sun, Huifei Wang, Yancheng Zhu — LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage&apos;s interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain </description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</title>
-      <link>https://arxiv.org/abs/2612.41441</link>
-      <guid isPermaLink="false">2612.41441</guid>
-      <description>Wei Cao, Hao Zhang, Jiapeng Tang — Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme vie</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
-      <link>https://arxiv.org/abs/2612.41454</link>
-      <guid isPermaLink="false">2612.41454</guid>
-      <description>Ying Wu, Boxuan Dong, Heshuai Li — Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, Robo</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models</title>
-      <link>https://arxiv.org/abs/2612.33738</link>
-      <guid isPermaLink="false">2612.33738</guid>
-      <description>SingVL Team, Yichen Bai, Jialun Cai — General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception, reasoning, and cognition, and supports rule-guided fast-slow cooperative assessment. Its four-stage construction loop begins with specialist strengthening: targeted problem solving across eight expert tracks develops expertise and supervision sources. Expert-augmented supervised fine-tuning (SFT) uses demonstrations to establish shared task behavior, narrow the expert--student gap, and prepare a</description>
-      <pubDate>2026-12-20T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>PixRenderer: VAE-Free Streaming Generative Reference Rendering</title>
-      <link>https://arxiv.org/abs/2612.41443</link>
-      <guid isPermaLink="false">2612.41443</guid>
-      <description>Guian Fang, Dongyue Lu, Shengju Qian — Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Nesterov Policy Optimization</title>
-      <link>https://arxiv.org/abs/2612.41057</link>
-      <guid isPermaLink="false">2612.41057</guid>
-      <description>Yuzhong Zhao, Lingjie Jiang, Yilin Jia — Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate</title>
-      <link>https://arxiv.org/abs/2612.39353</link>
-      <guid isPermaLink="false">2612.39353</guid>
-      <description>Guanxu Chen, Qihao Lin, Jingyi Yang — We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate Multivac-RSI across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs, GPUs</description>
-      <pubDate>2026-12-23T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging</title>
-      <link>https://arxiv.org/abs/2612.38977</link>
-      <guid isPermaLink="false">2612.38977</guid>
-      <description>Yan Hong, Ziheng Peng, Yujie Zhou — When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, and can include the pretrained model (Base) as a zero-target boundary domain on unlabeled general prompts. Width-normalized finite-time spectral flow preserves Base on the joint kernel and bounds drift in weakly constrained directions, while a restarted second pass from the same update gives greater</description>
-      <pubDate>2026-12-23T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>MoRA-World: A World Robots Can Practice In</title>
-      <link>https://arxiv.org/abs/2612.40964</link>
-      <guid isPermaLink="false">2612.40964</guid>
-      <description>Ye Fang, Shuai Yang, Xin Ma — Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot&apos;s actions and renders synchronized head and wrist views. A shared action space for cross-embodiment control lets us pretrain MoRA-World on over 5,000 hours of manipulation video spanning seven robot platforms and human hands. A 3D viewpoint memory helps preserve scene detail</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding</title>
-      <link>https://arxiv.org/abs/2612.32047</link>
-      <guid isPermaLink="false">2612.32047</guid>
-      <description>Xiaoyang Yi, Wei Zhang, Qi Guo — Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant&apos;s actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person&apos;s enduring identity to their changing appearance and behavior. Its five interrelated dimensions capture a person&apos;s appearance and state at each moment, trace the course of their actions, and describe how they interact with other people and their surroundings. These observations help explain a person&apos;s intentions in context. Building on this framework, we develop Human-Ve</description>
-      <pubDate>2026-12-19T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space</title>
-      <link>https://arxiv.org/abs/2612.39846</link>
-      <guid isPermaLink="false">2612.39846</guid>
-      <description>Wanshui Gan, Jinghao Yan, Kaixu Chen — We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and δ_1 across six datasets. To establish the practical relevance of spatial coding, we further conduct Sim2Sim2Sim and Real2Sim2Real experiments. Across all three simulated domains, depth-assisted reconstruction reduces mean geometric errors and improves aggregate downs</description>
-      <pubDate>2026-12-23T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>
-      <link>https://arxiv.org/abs/2612.31967</link>
-      <guid isPermaLink="false">2612.31967</guid>
-      <description>Cheng Yang, Youjin Wang, Kun Liu — Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of gen</description>
-      <pubDate>2026-12-24T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</title>
-      <link>https://arxiv.org/abs/2612.39800</link>
-      <guid isPermaLink="false">2612.39800</guid>
-      <description>Xinyu Lian, Jian Mao, Wanshui Gan — Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified</description>
-      <pubDate>2026-12-23T00:00:00.000Z</pubDate>
-    </item>
-    <item>
-      <title>ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</title>
-      <link>https://arxiv.org/abs/2612.32186</link>
-      <guid isPermaLink="false">2612.32186</guid>
-      <description>Mingfei Lu, Xixuan Hao, Zinuo Li — Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly </description>
-      <pubDate>2026-12-19T00:00:00.000Z</pubDate>
     </item>
   </channel>
 </rss>
