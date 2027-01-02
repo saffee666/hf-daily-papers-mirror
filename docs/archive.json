@@ -119024,7 +119024,7 @@
       "upvotes": 0,
       "publishedAt": "2026-12-31T00:00:00.000Z",
       "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
-      "githubRepo": "",
+      "githubRepo": "https://github.com/jyzhang1208/DreamOne",
       "submittedBy": "RunpeiDong"
     },
     "2612.47935": {
@@ -119665,9 +119665,242 @@
       "submittedOnDailyAt": "2026-12-31T00:00:00.000Z",
       "githubRepo": "https://github.com/onevfall/CineLong",
       "submittedBy": "onevfall"
+    },
+    "2612.36489": {
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "authors": [
+        "Jie Zhang"
+      ],
+      "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are widespread and harmful, and present an end-to-end, policy-free physical health-check and repair framework for robot demonstrations. First, our health check stress-tests recorded end-effector targets in closed loop under randomized mass and friction, measuring nominal repeatability p_0 and physical robustness S to separate robust demonstrations from flagged ones. Second, checking 500 human and 800 generated demonstrations across two insertion tasks and four arms exposes fragile successes in every source; source-paired comparisons show same-robot synthesis preserves margin, whereas cross-robot transfer lowers mean S by 0.17-0.33 in four of six settings. Third, health checks build at zero extra cost a transfer record of which human sources suit each robot. Using this lineage to reuse or switch sources recovers independently confirmed robust replacements for 677 of 905 flagged demonstrations (74.8%). On Square-IIWA, in-place repair of 380 of 1,000 demonstrations preserves all placements and raises behavior-cloning (BC) success under physics perturbations from 58.0% to 80.3% (+22.3 percentage points, pp); at 531 demonstrations, repair beats filtering by +9.6 pp and generalizes to un-audited impulse and center-of-mass shifts, providing a drop-in health-check and repair module for imitation-learning datasets and generators.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "goldlen"
+    },
+    "2612.49288": {
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "authors": [
+        "Chong Zeng",
+        "Xuanda Yang",
+        "Lvmin Zhang",
+        "Miloš Hašan",
+        "Maneesh Agrawala"
+      ],
+      "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and viewpoints. From this sequence, we select six frontal relightings and six oblique views that instantiate a plausible target material. MatDuet then alternates discrete and continuous optimization. A coding agent writes an executable Blender program and declares its continuous parameters, which a differentiable renderer fits to the virtual gonioreflectometer relightings while holding the program fixed. The resulting program, its rendered images, matching scores, and visual critique are fed back to the coding agent, allowing fitting residuals to guide subsequent program revisions. The output is resolution-independent Blender source code whose structure and parameters remain available for rendering and editing. Across synthetic materials, authored Blender and Substance materials, and real photographs, MatDuet reduces LPIPS by 9.3-26.1% relative to the strongest baseline on each dataset. Ablations analyze input augmentation, agentic search, differentiable refinement, and test-time scaling. Our code, data, and additional results are available at https://matduet-agent.github.io/.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "https://github.com/iamNCJ/MatDuet",
+      "submittedBy": "NCJ"
+    },
+    "2612.41929": {
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "authors": [
+        "Xu Wang",
+        "Haojie Chen",
+        "Lingzhuo Liu",
+        "Qiudan Zhang",
+        "Yun Zhang"
+      ],
+      "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc codec that reconstructs a semantic vector for every original Gaussian while leaving the geometry and downstream rendering interface unchanged. Concretely, we design a regional sharing strategy that exploits training-view mask proposals and alpha contributions to identify 3D shared regions. Concurrently, an independent pointwise autoencoder is employed to project source features into a low-dimensional latent space. Afterwards, we develop a semantic- and render-aware rate-distortion optimization to construct a structured dictionary comprising shared bases, assignment indices, and residual codewords for efficient compression. Unlike conventional generic vector codecs, our sharing strategy is constrained by both 3D adjacency and mask proposal support, thereby ensuring semantic consistency. Experiments on 3D-OVS show that our method reduces a lifted 3DGS carrier from 625.9 to 0.8 MB while retaining an mIoU of 86.2, compared with 86.7 for the source field.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "https://github.com/CCSunrain/ACGaussian",
+      "submittedBy": "CCSunrain"
+    },
+    "2612.48018": {
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "authors": [
+        "Arya Fayyazi",
+        "Saeid Shokoufa",
+        "Seyedarmin Azizi",
+        "Erfan Baghaei Portaghloo",
+        "Mehdi Kamal",
+        "Massoud Pedram"
+      ],
+      "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers later attention to it. When every key in a list is updated 24 times, accuracy rises from 0.017 to 0.733 for Qwen2.5-7B and from 0.457 to 0.664 for Qwen2.5-72B. On questions about revised facts, RII improves ten of fourteen models, by up to 0.48. The gains extend to paraphrased updates and to benchmarks made by others, and exceed those of published training-free methods. The cost falls on valid facts that resemble the changed ones. A check without labels warns of models in which RII would also inhibit current values. Code: https://github.com/AryaFayyazi/RII.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "Afayyazi"
+    },
+    "2612.49973": {
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "authors": [
+        "Cai Xu",
+        "Zheyuan Yang",
+        "Yilun Zhao"
+      ],
+      "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "https://github.com/SlowGuess/Abforge",
+      "submittedBy": "yilunzhao"
+    },
+    "2612.39189": {
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "authors": [
+        "Zihao Li",
+        "Sirui Chen",
+        "Xuying Ning",
+        "Tianxin Wei",
+        "Xiyuan Yang",
+        "Jingrui He"
+      ],
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "https://github.com/Violet24K/MetaEnv",
+      "submittedBy": "Violet24K"
+    },
+    "2612.48539": {
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "authors": [
+        "Yingbo Xiao",
+        "Zhenyu Li",
+        "Bin Hu",
+        "Liujia Ma",
+        "Zhengwentai Sun",
+        "Mutian Xu",
+        "Yuantao Chen",
+        "Jiahao Chang",
+        "Xiaoguang Han"
+      ],
+      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, we construct ReconSceneNet, which pairs real RGB-D observations with complete meshes and geometrically verified poses for 61,062 object instances from over 1,000 indoor scenes. We use it to fine-tune the pose branch of ReconViaGen-Occ, an object model that generates posed meshes from RGB-D views and achieves state-of-the-art surface accuracy on SCANnotate++ and ADT Static. Geometric alignment then refines the mesh poses against the input views, and a coding agent builds the rest of the scene around the aligned meshes with per-object error feedback. On ScanNet++ rooms, ReconViaGen-Agent improves the rendering quality and depth accuracy of both DeepSeek-V4.1-Flash and Mistral 5 Flash.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "nightgoodl"
+    },
+    "2612.51060": {
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "authors": [
+        "Eyüpcan Çelik",
+        "Mehmet Kemal Güllü"
+      ],
+      "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "https://github.com/Skyress1/ARM-FAT",
+      "submittedBy": "Skyress1"
+    },
+    "2612.49350": {
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "authors": [
+        "Yiming Ma",
+        "Vicky Goh",
+        "Sebastien Ourselin",
+        "Michela Antonelli"
+      ],
+      "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at 768 times 768. For joint multi-modal adaptation, PAVE-MoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone. Deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at https://github.com/Yiming-M/PAVE",
+      "upvotes": 0,
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "Yiming-M"
+    },
+    "2612.49429": {
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "authors": [
+        "Dejan Čugalj"
+      ],
+      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out and why: 283.2 hours, of which the largest part is the speech of the chair, whose formulaic sentences in the record often differ from what was said. We report the checks that were run on the published set, the corrections of speaker data, and the limits of the set.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "datatab"
+    },
+    "2612.51119": {
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "authors": [
+        "Zengyi Wo",
+        "Yukang Cao",
+        "Shiyu Zhang",
+        "Zeyu Lou",
+        "Chengjing Yuan",
+        "Wende Tan",
+        "ZY Cui",
+        "Jingkang Yang",
+        "Shiqi Yang",
+        "Liang Wang",
+        "Chenyang Si"
+      ],
+      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π_{0.5} success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "wozengyi"
+    },
+    "2612.47860": {
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "authors": [
+        "Yan Jiang",
+        "Yanran Tang",
+        "Ruihong Qiu",
+        "Zi Huang"
+      ],
+      "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address this, we propose HiBlock, a Hierarchical Block-size policy learning framework via Group Relative Policy Optimization (GRPO). HiBlock comprises a high-level policy that selects a block-size action and a low-level policy that generates the response under the selected block size, transforming block size from a predefined hyperparameter into a learnable action. During post-training, HiBlock explores diverse block-size actions across GRPO rollouts, while during inference, the learnt policy selects a block size for each input task before response generation. Experiments on 13 benchmarks show its effectiveness in dLLM cross-domain generalisation.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "YanJiangJerry"
+    },
+    "2612.50249": {
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "authors": [
+        "Qing Xu",
+        "Zhen Chen"
+      ],
+      "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "xq141839"
+    },
+    "2612.47348": {
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "authors": [
+        "Yuen Chen",
+        "Hari Sundaram",
+        "Han Zhao"
+      ],
+      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.\n  We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge F_1 from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window.\n  To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. When we change causal relationships but keep variable names fixed, GPT-6-Astra rejects most obsolete edges yet recovers only 52.13% of new edges. These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "https://github.com/chenyuen0103/causalmix-benchmark",
+      "submittedBy": "chenyuen0103"
+    },
+    "2609.37656": {
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "authors": [
+        "Bowen Yuan",
+        "Danny Wang",
+        "Ruihong Qiu",
+        "Zijian Wang",
+        "Zi Huang"
+      ],
+      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence may influence the generated response through multiple intermediate reasoning paths, while existing methods trace only a limited subset of these paths, causing important visual contributions to be underestimated. Motivated by these insights, we introduce VTrace, a multimodal token-attribution framework that traces input contributions through intermediate reasoning and calibrates attribution scores across modalities. VTrace constructs pairwise attributions that highlight token-specific contributions and aggregates all forward attribution paths in closed form to account for both direct and indirect contributions. Cross-modal calibration then rescales image and text attribution scores using modality contributions estimated from response-likelihood changes, enabling a unified ranking of input tokens. Evaluations against seven baselines across six visual reasoning benchmarks demonstrate the superior attribution faithfulness. Project page: https://vtrace-attribution.github.io/.",
+      "upvotes": 0,
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "submittedOnDailyAt": "2027-01-01T00:00:00.000Z",
+      "githubRepo": "",
+      "submittedBy": "DannyW618"
     }
   },
   "dates": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -119756,7 +119989,6 @@
     "2026-10-07",
     "2026-10-06",
     "2026-10-05",
-    "2026-10-04",
-    "2026-10-03"
+    "2026-10-04"
   ]
 }
